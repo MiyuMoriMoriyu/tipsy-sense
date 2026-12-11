@@ -9,7 +9,7 @@ Every drink you take in a duel makes your Bluetooth toy react. The stronger the 
 
 ## Download
 
-Get **Install Tipsy Sense.exe** from the [latest release](../../releases/latest).
+Get **TipsySense-1.3.0.zip** from the [latest release](../../releases/latest). It holds the installer and a short guide.
 
 Rather not run an installer? Get **TipsySense-1.3.0-manual.zip** from the same page instead. It holds the same files ready to copy into the game folder by hand, with the steps in its `README.txt`.
 
@@ -22,8 +22,10 @@ Rather not run an installer? Get **TipsySense-1.3.0-manual.zip** from the same p
 ## Install
 
 1. Close the game.
-2. Run **Install Tipsy Sense.exe** and press **Install**. It finds the game through Steam by itself, adds the UE4SS mod loader if the game doesn't have it yet, and makes a **Tipsy Sense** shortcut on your Desktop and in the Start menu.
+2. Unzip the download, run **Install Tipsy Sense.exe** and press **Install**. It finds the game through Steam by itself, adds the UE4SS mod loader if the game doesn't have it yet, and makes a **Tipsy Sense** shortcut on your Desktop and in the Start menu.
 3. Windows may show **"Windows protected your PC"** the first time, because the installer isn't paid-for signed. Press **More info**, then **Run anyway**.
+
+Some antivirus apps flag the installer because it is new and unsigned. All of its code is in this repo. If that worries you, use the manual zip instead.
 
 To update, run a newer installer the same way. Your toys and settings are kept.
 
@@ -45,7 +47,7 @@ Windows Settings > Apps > Installed apps > Tipsy Sense > Uninstall. It removes t
 
 Press **Logs** in the sidebar. It opens the folder with `tipsysense.log`, which shows what happened.
 
-Found a bug? Message **._miyu._** on Discord or [open an issue](../../issues), and attach `tipsysense.log` if you can.
+Found a bug? Message `._miyu._` on Discord or [open an issue](../../issues), and attach `tipsysense.log` if you can.
 
 ## Building
 
@@ -55,7 +57,7 @@ Windows with the .NET Framework 4.8 compiler (`csc.exe`, part of Windows) and Py
 - `webview2-1.0.4370.26\microsoft.web.webview2.1.0.4370.26.nupkg` from [NuGet](https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.4370.26), with its DLLs unpacked to `webview2-1.0.4370.26\x\`
 - `UE4SS_v4.0.0.zip` from [RE-UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)
 
-Then run `python tools\build_release.py`. The installer and the manual-install zip land in `dist`.
+Then run `python tools\build_release.py`. The installer zip and the manual-install zip land in `dist`.
 
 ## Credits
 
