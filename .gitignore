@@ -1,0 +1,5 @@
+downloads/
+dist/
+test_bin/
+src/Mods/TipsySense/bin/
+__pycache__/

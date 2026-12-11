@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tipsy Sense</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></symbol>
+  <symbol id="i-bt" viewBox="0 0 24 24"><path d="m7 7 10 10-5 4V3l5 4L7 17"/></symbol>
+  <symbol id="i-toy" viewBox="0 0 24 24"><path d="M12 3c3 3.2 5 6.4 5 9.5a5 5 0 0 1-10 0C7 9.4 9 6.2 12 3Z"/><path d="M12 13.5a1.6 1.6 0 0 0 0 3"/></symbol>
+  <symbol id="i-vibe" viewBox="0 0 24 24"><rect x="9" y="5" width="6" height="14" rx="3"/><path d="M5.5 9v6M18.5 9v6M2.8 10.5v3M21.2 10.5v3"/></symbol>
+  <symbol id="i-squeeze" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4"/><path d="m10.5 4.5 1.5 2 1.5-2M10.5 19.5l1.5-2 1.5 2M4.5 10.5l2 1.5-2 1.5M19.5 10.5l-2 1.5 2 1.5"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.1-5"/><path d="M17.5 3v4.2h-4.2"/></symbol>
+  <symbol id="i-range" viewBox="0 0 24 24"><path d="M3 12h18"/><circle cx="8" cy="12" r="2.2"/><circle cx="16" cy="12" r="2.2"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M12 9.5v5"/><path d="M8.5 7.5a6 6 0 0 0 0 9M15.5 7.5a6 6 0 0 1 0 9M5.5 5a10 10 0 0 0 0 14M18.5 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5Z"/></symbol>
+  <symbol id="i-level" viewBox="0 0 24 24"><path d="M5 19V13M10 19V9M15 19V11M20 19V5"/></symbol>
+  <symbol id="i-batt" viewBox="0 0 24 24"><rect x="3" y="8" width="16" height="8" rx="2"/><path d="M21.5 11v2"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m7 7 10 10M17 7 7 17"/></symbol>
+  <symbol id="i-feel" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2.1-5"/><path d="M6.5 3v4.2h4.2"/></symbol>
+</svg>
+
+<aside class="side">
+  <div class="power">
+    <button id="power" title="Listen to the game"><svg class="i"><use href="#i-power"/></svg>On</button>
+    <button id="stop" class="stop" title="Stop every toy now"><svg class="i"><use href="#i-stop"/></svg>Stop</button>
+  </div>
+  <div class="label">Toys</div>
+  <ul class="toys" id="toys"></ul>
+  <button class="find" id="find"><svg class="i"><use href="#i-search"/></svg><span class="spin"></span><span id="findtext">Start searching</span></button>
+  <div class="findnote" id="findnote"></div>
+  <div class="links">
+    <button id="feel" title="How each drink feels"><svg class="i"><use href="#i-feel"/></svg>Feel</button>
+    <button id="logs" title="Open the log folder"><svg class="i"><use href="#i-pulse"/></svg>Logs</button>
+  </div>
+</aside>
+
+<main id="main"></main>
+
+<footer class="status">
+  <span class="st" id="game"><i></i>Game: <b>Not running</b></span>
+  <span class="st" id="now"><i></i>Now: <b>Waiting for a drink</b></span>
+  <span class="keyhint" id="keyhint">Panic key Ctrl+Alt+P</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
