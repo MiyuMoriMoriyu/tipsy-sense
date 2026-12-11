@@ -1,3 +1,6 @@
+hooman note:
+yeye wow lovense addon for drunken goddess reflux wow no way, im not using this, i dont even hav a lovense. just thought itd be funni 
+
 # Tipsy Sense
 
 A mod for **Drunken Goddess Reflux**. For adults (18+).
