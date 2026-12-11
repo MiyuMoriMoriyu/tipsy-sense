@@ -57,7 +57,7 @@ Then run `python tools\build_release.py`. The installer lands in `dist`.
 
 ## Credits
 
-Questions or bugs: **._miyu._** on Discord. [MIT licence](LICENSE).
+Questions or bugs: `._miyu._` on Discord. [MIT licence](LICENSE).
 
 Tipsy Sense uses [Intiface Engine](https://github.com/buttplugio/buttplug) (Buttplug, BSD licence, Nonpolynomial Labs), the [Microsoft Edge WebView2 SDK](https://www.nuget.org/packages/Microsoft.Web.WebView2) (BSD licence) and [RE-UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (MIT licence). Their licence texts are installed in the mod's `licenses` folder.
 
