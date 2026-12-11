@@ -11,6 +11,8 @@ Every drink you take in a duel makes your Bluetooth toy react. The stronger the 
 
 Get **Install Tipsy Sense.exe** from the [latest release](../../releases/latest).
 
+Rather not run an installer? Get **TipsySense-1.3.0-manual.zip** from the same page instead. It holds the same files ready to copy into the game folder by hand, with the steps in its `README.txt`.
+
 ## What you need
 
 - Windows 10 or 11 with Bluetooth
@@ -53,7 +55,7 @@ Windows with the .NET Framework 4.8 compiler (`csc.exe`, part of Windows) and Py
 - `webview2-1.0.4370.26\microsoft.web.webview2.1.0.4370.26.nupkg` from [NuGet](https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.4370.26), with its DLLs unpacked to `webview2-1.0.4370.26\x\`
 - `UE4SS_v4.0.0.zip` from [RE-UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)
 
-Then run `python tools\build_release.py`. The installer lands in `dist`.
+Then run `python tools\build_release.py`. The installer and the manual-install zip land in `dist`.
 
 ## Credits
 

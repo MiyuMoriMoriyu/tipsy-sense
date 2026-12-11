@@ -122,6 +122,11 @@ def main():
     print(f"version {v}: payload {len(names)} files, installer {exe.stat().st_size // 1024} KB, zip {pack.stat().st_size // 1024} KB")
     print(f"installer sha256 {digest}")
     print("private info: " + ("; ".join(problems) if problems else "none found"))
+    if not problems:
+        r = subprocess.run([sys.executable, str(tools / "build_manual.py")], capture_output=True, text=True)
+        print("manual " + (r.stdout + r.stderr).strip())
+        if r.returncode != 0:
+            problems.append("manual package")
     sys.exit(1 if problems else 0)
 
 
